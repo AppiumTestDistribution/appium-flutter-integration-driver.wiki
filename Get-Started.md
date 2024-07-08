@@ -4,8 +4,8 @@ Welcome to the appium-flutter-integration-driver Wiki! Here, you'll find all the
 
 ## Table of Contents 📖
 
-1. [Installing WDIO Flutter By Service](#installing-wdio-flutter-by-service) 🛠️
-2. [Adding Appium Java-client Dependency](#adding-appium-java-client-dependency) 📦
+1. [Installing WDIO Flutter By Service](#installing-wdio-flutter-by-service-) 🛠️
+2. [Adding Appium Java-client Dependency](#adding-appium-java-client-dependency-) 📦
 3. [Finding Elements in Flutter Context](#finding-elements-in-flutter-context) 🔍
    - [Locate Elements by Flutter Key](#locate-elements-by-flutter-key) 🗝️
 4. [Examples](#examples) 💡
