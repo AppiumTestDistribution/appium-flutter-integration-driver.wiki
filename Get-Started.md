@@ -250,17 +250,3 @@ System.out.println(allAttributes);
 ```
 
 Feel free to explore and contribute to our project. If you have any questions or suggestions, don't hesitate to reach out!
-
----
-
-## Contributing 🤝
-
-If you're interested in contributing to this project, check out our [Contributing Guide](CONTRIBUTING.md) for more information on how to get started.
-
-## Community 🌍
-
-Join our community discussions on [Gitter](https://gitter.im/YourProjectName) and follow us on [Twitter](https://twitter.com/YourProjectName) for updates!
-
----
-
-This structure now includes emojis to make the wiki more engaging and easier to follow.
