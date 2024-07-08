@@ -1,5 +1,3 @@
-# Project Wiki 📚
-
 Welcome to the appium-flutter-integration-driver Wiki! Here, you'll find all the information you need to get started with our open-source project. Whether you're using WDIO or the Appium Java-client, this guide will help you set up and use the driver for Flutter contexts.
 
 ## Table of Contents 📖
