@@ -245,4 +245,21 @@ String allAttributes = switchButton.getAttribute("all"); // Will return all attr
 System.out.println(allAttributes);
 ```
 
+
+### How to use barcode scanning or mock image?
+
+```javascript
+const firstImageToMock = path.resolve('test/qr.png');
+const secondImageToMock = path.resolve('test/SecondImage.png');
+
+const firstInjectedImage = await browser.flutterInjectImage(firstImageToMock);
+//Click on the camera button or image picker. This will pick the mocked imaged.
+const secondInjectedImage = await browser.flutterInjectImage(secondInjectedImage);
+//Click on the camera button or image picker. This will pick the secondInjectedImage.
+// Now if you need to again mock the first image 
+await browser.flutterActivateInjectedImage({ imageId: firstInjectedImage });
+//Click on the camera button or image picker. This will pick the firstInjectedImage.
+
+```
+
 Feel free to explore and contribute to our project. If you have any questions or suggestions, don't hesitate to reach out!
